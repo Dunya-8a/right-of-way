@@ -251,5 +251,13 @@
     "kind": "daily",
     "title": "VSP RF C1 vs. STARLINK-35366",
     "file": "2026-11-23.json"
+  },
+  {
+    "id": "2026-12-03",
+    "number": 30,
+    "date": "2026-12-03",
+    "kind": "daily",
+    "title": "HYPERFIELD-1A vs. STARLINK-36844",
+    "file": "2026-12-03.json"
   }
 ]
