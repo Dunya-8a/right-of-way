@@ -259,5 +259,13 @@
     "kind": "daily",
     "title": "HYPERFIELD-1A vs. STARLINK-36844",
     "file": "2026-12-03.json"
+  },
+  {
+    "id": "2026-12-06",
+    "number": 31,
+    "date": "2026-12-06",
+    "kind": "daily",
+    "title": "STARLINK-31070 vs. PHASMA-DIRAC",
+    "file": "2026-12-06.json"
   }
 ]
