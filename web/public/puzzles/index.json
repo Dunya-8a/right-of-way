@@ -267,5 +267,13 @@
     "kind": "daily",
     "title": "STARLINK-31070 vs. PHASMA-DIRAC",
     "file": "2026-12-06.json"
+  },
+  {
+    "id": "2026-12-08",
+    "number": 32,
+    "date": "2026-12-08",
+    "kind": "daily",
+    "title": "COSMOS 2581 vs. COSMOS 2582",
+    "file": "2026-12-08.json"
   }
 ]
