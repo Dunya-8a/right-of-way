@@ -283,5 +283,13 @@
     "kind": "daily",
     "title": "STARLINK-1434 vs. AEROCUBE 16A",
     "file": "2026-12-09.json"
+  },
+  {
+    "id": "2026-12-15",
+    "number": 34,
+    "date": "2026-12-15",
+    "kind": "daily",
+    "title": "SITRO-AIS 5 (KATYS) vs. STARLINK-32808",
+    "file": "2026-12-15.json"
   }
 ]
