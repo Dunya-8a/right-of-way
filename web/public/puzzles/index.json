@@ -291,5 +291,13 @@
     "kind": "daily",
     "title": "SITRO-AIS 5 (KATYS) vs. STARLINK-32808",
     "file": "2026-12-15.json"
+  },
+  {
+    "id": "2026-12-16",
+    "number": 35,
+    "date": "2026-12-16",
+    "kind": "daily",
+    "title": "STARLINK-5753 vs. CZ-4 DEB",
+    "file": "2026-12-16.json"
   }
 ]
