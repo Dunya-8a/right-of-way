@@ -299,5 +299,13 @@
     "kind": "daily",
     "title": "STARLINK-5753 vs. CZ-4 DEB",
     "file": "2026-12-16.json"
+  },
+  {
+    "id": "2026-12-18",
+    "number": 36,
+    "date": "2026-12-18",
+    "kind": "daily",
+    "title": "STARLINK-11171 vs. ISS OBJECT YM",
+    "file": "2026-12-18.json"
   }
 ]
