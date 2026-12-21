@@ -315,5 +315,13 @@
     "kind": "daily",
     "title": "COSMOS 2581 vs. COSMOS 2582",
     "file": "2026-12-19.json"
+  },
+  {
+    "id": "2026-12-21",
+    "number": 38,
+    "date": "2026-12-21",
+    "kind": "daily",
+    "title": "KANOPUS-V 6 vs. STARLINK-3615",
+    "file": "2026-12-21.json"
   }
 ]
