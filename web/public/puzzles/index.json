@@ -323,5 +323,13 @@
     "kind": "daily",
     "title": "KANOPUS-V 6 vs. STARLINK-3615",
     "file": "2026-12-21.json"
+  },
+  {
+    "id": "2026-12-23",
+    "number": 39,
+    "date": "2026-12-23",
+    "kind": "daily",
+    "title": "FLOCK 4G-15 vs. STARLINK-37013",
+    "file": "2026-12-23.json"
   }
 ]
