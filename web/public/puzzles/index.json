@@ -331,5 +331,13 @@
     "kind": "daily",
     "title": "FLOCK 4G-15 vs. STARLINK-37013",
     "file": "2026-12-23.json"
+  },
+  {
+    "id": "2026-12-24",
+    "number": 40,
+    "date": "2026-12-24",
+    "kind": "daily",
+    "title": "STARLINK-3711 vs. STARLINK-6132",
+    "file": "2026-12-24.json"
   }
 ]
