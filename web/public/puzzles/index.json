@@ -339,5 +339,13 @@
     "kind": "daily",
     "title": "STARLINK-3711 vs. STARLINK-6132",
     "file": "2026-12-24.json"
+  },
+  {
+    "id": "2026-12-26",
+    "number": 41,
+    "date": "2026-12-26",
+    "kind": "daily",
+    "title": "STARLINK-5732 vs. PHASMA-LAMARR",
+    "file": "2026-12-26.json"
   }
 ]
